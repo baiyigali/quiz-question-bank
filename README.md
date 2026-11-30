@@ -35,7 +35,7 @@ sets/<set-id>.json    # 每套题一个文件
 | updatedAt | string? | 更新日期 |
 | sets | array | 套题指针列表 |
 
-`sets[]` 每项：`{"id", "title", "url"}`。`url` 为相对本 index 的路径（也可用完整 URL；或直接内联 `"inline": {...整套题...}`）。
+`sets[]` 每项：`{"id", "title", "url"}`。**`url` 统一使用绝对 URL**（完整地址，便于跨仓库/跨域统一管理）；也支持内联 `"inline": {...整套题...}`。
 
 ### sets/&lt;set-id&gt;.json
 
@@ -66,10 +66,10 @@ sets/<set-id>.json    # 每套题一个文件
 ## 如何新增一套题（两步）
 
 1. 新建 `sets/<set-id>.json`，按上面的协议写题。
-2. 在 `index.json` 的 `sets` 数组追加一行指针：
+2. 在 `index.json` 的 `sets` 数组追加一行指针（绝对 URL）：
 
 ```json
-{"id": "<set-id>", "title": "套题标题", "url": "sets/<set-id>.json"}
+{"id": "<set-id>", "title": "套题标题", "url": "https://raw.githubusercontent.com/baiyigali/quiz-question-bank/main/sets/<set-id>.json"}
 ```
 
 提交推送到 `main` 后，App 里点「刷新」即可同步。

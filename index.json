@@ -7,7 +7,12 @@
     {
       "id": "demo-core-v1",
       "title": "示例题库 · 核心知识点",
-      "url": "sets/demo-core-v1.json"
+      "url": "https://raw.githubusercontent.com/baiyigali/quiz-question-bank/main/sets/demo-core-v1.json"
+    },
+    {
+      "id": "fsrs-basics-v1",
+      "title": "间隔重复入门",
+      "url": "https://raw.githubusercontent.com/baiyigali/quiz-question-bank/main/sets/fsrs-basics-v1.json"
     }
   ]
 }
