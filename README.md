@@ -10,6 +10,12 @@ https://raw.githubusercontent.com/baiyigali/quiz-question-bank/main/index.json
 
 在 App「题库来源」中添加上述 URL，点刷新即可拉取全部套题。
 
+备源（jsDelivr，本机网络访问 raw 不稳时使用；CDN 有缓存，更新后可能延迟数小时生效）：
+
+```
+https://cdn.jsdelivr.net/gh/baiyigali/quiz-question-bank@main/index.json
+```
+
 ## 目录结构
 
 ```
