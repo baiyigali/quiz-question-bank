@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "quiz-question-bank",
+  "title": "智能刷题 · 公开题库",
+  "updatedAt": "2026-11-30",
+  "sets": [
+    {
+      "id": "demo-core-v1",
+      "title": "示例题库 · 核心知识点",
+      "url": "sets/demo-core-v1.json"
+    }
+  ]
+}

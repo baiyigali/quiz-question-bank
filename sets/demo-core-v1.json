@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-core-v1",
+  "title": "示例题库 · 核心知识点",
+  "meta": {"subject": "通用", "level": "示例"},
+  "origin": {"source": "github:baiyigali/quiz-question-bank", "confirmed": "true"},
+  "questions": [
+    {
+      "id": "dc-q1",
+      "type": "single",
+      "stem": "下列关于题库来源协议的说法，哪一项是正确的？",
+      "options": [
+        {"key": "A", "text": "index 可以列出多套题，每套题只能是内联对象"},
+        {"key": "B", "text": "index 可以列出多套题，每套题可用 url 或 inline"},
+        {"key": "C", "text": "set 必须包含答案以外的所有字段，不能带 meta"},
+        {"key": "D", "text": "schemaVersion 可以省略"}
+      ],
+      "answer": ["B"],
+      "explanation": "index 的 sets 支持 url 引用与 inline 内联两种形式；schemaVersion 必填。",
+      "tags": ["数据协议"],
+      "meta": {}
+    },
+    {
+      "id": "dc-q2",
+      "type": "multiple",
+      "stem": "关于 AI 生成题目进入正式题库的流程，哪些说法是正确的？（多选）",
+      "options": [
+        {"key": "A", "text": "生成结果先进入草稿，不直接出现在题库中心"},
+        {"key": "B", "text": "用户在审核界面逐题确认后才能保存为正式题"},
+        {"key": "C", "text": "结构校验失败的题目会静默丢弃"},
+        {"key": "D", "text": "Token 不应出现在导出文件中"}
+      ],
+      "answer": ["A", "B", "D"],
+      "explanation": "AI 只产草稿，必须人工审核；失败不会静默丢弃，而是给出明确反馈并进入人工编辑。",
+      "tags": ["生成流程", "隐私"],
+      "meta": {}
+    },
+    {
+      "id": "dc-q3",
+      "type": "single",
+      "stem": "单选题的答案数组 answer 应该包含几个元素？",
+      "options": [
+        {"key": "A", "text": "0 个"},
+        {"key": "B", "text": "恰好 1 个"},
+        {"key": "C", "text": "至少 2 个"},
+        {"key": "D", "text": "任意多个"}
+      ],
+      "answer": ["B"],
+      "explanation": "协议规定单选题 answer 恰好 1 个选项 key。",
+      "tags": ["数据协议"],
+      "meta": {}
+    }
+  ]
+}
