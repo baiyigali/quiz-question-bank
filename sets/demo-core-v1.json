@@ -12,7 +12,6 @@
   },
   "questions": [
     {
-      "id": "b84da1f7-fbb4-4dc6-b01d-b4ad23fdc2e1",
       "type": "single",
       "stem": "下列关于题库来源协议的说法，哪一项是正确的？",
       "options": [
@@ -43,7 +42,6 @@
       "meta": {}
     },
     {
-      "id": "e9c7c3d9-f209-40a1-88b3-372616e48fec",
       "type": "multiple",
       "stem": "关于 AI 生成题目进入正式题库的流程，哪些说法是正确的？（多选）",
       "options": [
@@ -77,7 +75,6 @@
       "meta": {}
     },
     {
-      "id": "b6534385-514d-43c3-9f92-15b3af6bcbb0",
       "type": "single",
       "stem": "单选题的答案数组 answer 应该包含几个元素？",
       "options": [
